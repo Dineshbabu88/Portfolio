@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dinesh Babu | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="brand">Dinesh Babu</div>
+            <nav class="nav" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <h1>Hi, I'm <strong>Dinesh Babu</strong></h1>
+                <p>Welcome to my personal portfolio. I build simple, clean experiences for the web.</p>
+                <p class="hero-actions">
+                    <a class="button" href="#projects">See my work</a>
+                    <a class="button button--secondary" href="#contact">Get in touch</a>
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <p>I’m a web creator with a focus on building clear, useful interfaces and dependable web experiences. I
+                    enjoy learning new tools, writing clean code, and shipping things that feel polished.</p>
+                <p>When I'm not coding, you can find me reading, sketching, or exploring new ideas.</p>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Project One</h3>
+                        <p>A clean, responsive landing page built with HTML, CSS, and JavaScript.</p>
+                        <a class="card-link" href="#" aria-label="View Project One">View</a>
+                    </article>
+                    <article class="card">
+                        <h3>Project Two</h3>
+                        <p>A small web app that demonstrates interactive UI patterns using vanilla JavaScript.</p>
+                        <a class="card-link" href="#" aria-label="View Project Two">View</a>
+                    </article>
+                    <article class="card">
+                        <h3>Project Three</h3>
+                        <p>A simple portfolio template you can use as a starting point for your own site.</p>
+                        <a class="card-link" href="#" aria-label="View Project Three">View</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container">
+                <h2>Contact</h2>
+                <p>If you'd like to connect, send a message via email or connect on LinkedIn.</p>
+                <ul class="contact-list">
+                    <li>Email: <a href="mailto:dinesh@example.com">dinesh@example.com</a></li>
+                    <li>LinkedIn: <a href="#" target="_blank" rel="noopener">linkedin.com/in/dinesh</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Dinesh Babu. Built with HTML & CSS.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile nav toggle
+        const toggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('.nav');
+
+        toggle.addEventListener('click', () => {
+            nav.classList.toggle('nav--open');
+            toggle.classList.toggle('menu-toggle--open');
+        });
+    </script>
+</body>
+
+</html>
